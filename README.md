@@ -29,8 +29,8 @@ fixtures/products/example/  a stub product so this repo's own CI renders every c
 | Zen Reader | `Datgel/Zen-Reader` | `external/Datgel.Legal` (submodule) | `tools/legal-suite/products/zen-reader` | `website/{privacy-policy,terms-of-use,…}/` |
 | Email Sprucer | `Datgel/EmailSprucer` | `external/Datgel.Legal` (submodule) | `tools/legal-suite/products/email-sprucer` | `website/legal/` |
 
-Each product repo's CI checks out the pin (this repo is private: a read-only deploy key per
-consumer, from BWS), runs `build.py --check` + `test_legal_suite.py` against its own product
+Each product repo's CI checks out the pin anonymously (this repo is **public** on purpose,
+see CLAUDE.md), runs `build.py --check` + `test_legal_suite.py` against its own product
 directory, and runs `pin_status.py`, which **fails when the pin is not this repo's `main`**.
 
 ## Rendering (from the product repo's root)
