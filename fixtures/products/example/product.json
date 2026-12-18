@@ -1,0 +1,42 @@
+{
+  "//": "A FIXTURE, not a real product (ZR-2555). It exists so this repo's own CI exercises build.py and every clause; real products keep their directory in their own repo. Blocks are stubs except where a guard pins a phrase.",
+  "output": "fixtures/site/legal",
+  "vars": {
+    "PRODUCT": "Example App",
+    "TAGLINE": "An example.",
+    "DOMAIN": "example.com",
+    "COMPANY": "Datgel Asia Pte. Ltd.",
+    "COMPANY_SHORT": "Datgel Asia",
+    "UEN": "201132358H",
+    "ADDRESS": "1 North Bridge Road, #08-08, High Street Centre, Singapore 179094",
+    "EFFECTIVE": "1 January 2027",
+    "VERSION": "1.3",
+    "CONTACT_GENERAL": "hello@example.com",
+    "CONTACT_SUPPORT": "support@example.com",
+    "CONTACT_LEGAL": "legal@example.com",
+    "CONTACT_PRIVACY": "privacy@example.com",
+    "STORE": "the Microsoft commercial marketplace (AppSource)",
+    "STORE_PROVIDER": "Microsoft Corporation",
+    "LIABILITY_FLOOR": "SGD 100",
+    "PAYMENT_PROVIDER": "Airwallex",
+    "PRICE_STATEMENT": "At the date of this document the price is USD 50 per user per year, plus any tax that applies.",
+    "STORE_TERM": "Marketplace Provider",
+    "STORE_HEADING": "Marketplace terms",
+    "STORE_KIND": "marketplace",
+    "STORE_KIND_A": "a marketplace",
+    "STORE_KIND_PLURAL": "marketplaces",
+    "TRANSFER_COUNTRIES": "the United States, Australia and the European Union",
+    "OSS_NOTICES_WHERE": "within the app"
+  },
+  "descriptions": {
+    "index": "Example App index (fixture).",
+    "privacy": "Example App privacy (fixture).",
+    "terms": "Example App terms (fixture).",
+    "eula": "Example App eula (fixture).",
+    "acceptable-use": "Example App acceptable-use (fixture).",
+    "disclaimer": "Example App disclaimer (fixture).",
+    "refunds": "Example App refunds (fixture).",
+    "withdrawal": "Example App withdrawal (fixture)."
+  },
+  "site_root": "fixtures/site"
+}
