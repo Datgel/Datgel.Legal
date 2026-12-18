@@ -109,7 +109,7 @@ documents.
 
 ## Zen Reader onboarded (ZR-2437, 2026-12-17)
 
-Zen Reader now renders all eight documents from this directory:
+Zen Reader renders all eight documents from this suite:
 
 ```bash
 python external/Datgel.Legal/build.py tools/legal-suite/products/zen-reader   # writes website/{privacy-policy,terms-of-use,eula,
@@ -130,7 +130,7 @@ by them):
   bases / rights / what's-new, refunds cancel / reminders / request, withdrawal how / form /
   effect, EULA store scope, index hooks) and store variables (`STORE_TERM`, `STORE_KIND` …).
 
-(Until ZR-2555 this directory was vendored identically in both product repos and every clause
+(Until ZR-2555 this suite was vendored identically in both product repos and every clause
 change needed paired PRs; it now lives once, here.)
 
 Zen Reader acceptance is versioned by effective date (`ZenReader.Core/Legal/LegalDocuments.cs`,
