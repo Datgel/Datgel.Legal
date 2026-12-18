@@ -29,8 +29,8 @@ fixtures/products/example/  a stub product so this repo's own CI renders every c
 | Zen Reader | `Datgel/Zen-Reader` | `external/Datgel.Legal` (submodule) | `tools/legal-suite/products/zen-reader` | `website/{privacy-policy,terms-of-use,…}/` |
 | Email Sprucer | `Datgel/EmailSprucer` | `external/Datgel.Legal` (submodule) | `tools/legal-suite/products/email-sprucer` | `website/legal/` |
 
-Each product repo's CI checks out the pin (this repo is private: a read-only deploy key per
-consumer, from BWS), runs `build.py --check` + `test_legal_suite.py` against its own product
+Each product repo's CI checks out the pin anonymously (this repo is **public** on purpose,
+see CLAUDE.md), runs `build.py --check` + `test_legal_suite.py` against its own product
 directory, and runs `pin_status.py`, which **fails when the pin is not this repo's `main`**.
 
 ## Rendering (from the product repo's root)
@@ -109,7 +109,7 @@ documents.
 
 ## Zen Reader onboarded (ZR-2437, 2026-12-17)
 
-Zen Reader now renders all eight documents from this directory:
+Zen Reader renders all eight documents from this suite:
 
 ```bash
 python external/Datgel.Legal/build.py tools/legal-suite/products/zen-reader   # writes website/{privacy-policy,terms-of-use,eula,
@@ -130,7 +130,7 @@ by them):
   bases / rights / what's-new, refunds cancel / reminders / request, withdrawal how / form /
   effect, EULA store scope, index hooks) and store variables (`STORE_TERM`, `STORE_KIND` …).
 
-(Until ZR-2555 this directory was vendored identically in both product repos and every clause
+(Until ZR-2555 this suite was vendored identically in both product repos and every clause
 change needed paired PRs; it now lives once, here.)
 
 Zen Reader acceptance is versioned by effective date (`ZenReader.Core/Legal/LegalDocuments.cs`,
