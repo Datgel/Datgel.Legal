@@ -13,8 +13,12 @@ jobs:
   test:
     # Required check: its name IS the status context on main's branch protection.
     name: Legal suite tests
-    # SYA-870: control-runner pattern (self-hosted linux-light via the org variable).
-    runs-on: ${{ fromJSON(vars.CONTROL_RUNNER || '["ubuntu-latest"]') }}
+    # GitHub-hosted ON PURPOSE (not the org CONTROL_RUNNER self-hosted pool): this repo is
+    # PUBLIC, the org's self-hosted runner groups do not serve public repos (a fork PR would
+    # run its code on an on-prem guest), and hosted minutes on a public repo are free, so
+    # they do not draw on the SYA-870 allowance. Verified 2026-12-18: the first run after the
+    # switch to public queued on linux-light with no runner.
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
